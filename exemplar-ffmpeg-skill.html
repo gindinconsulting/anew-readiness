@@ -1,0 +1,194 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplar assessment: ffmpeg-skill (kajisho5/ffmpeg-skill) — Anew</title><style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       margin: 0; background: #f6f7f9; color: #1a1d21; line-height: 1.55; }
+header.site { background: #14161a; color: #fff; padding: 14px 18px; }
+header.site .wrap { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap;
+       gap: 10px; align-items: baseline; justify-content: space-between; }
+header.site .brand { font-weight: 800; font-size: 17px; letter-spacing: .01em; }
+header.site .brand span { color: #7aa2f7; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
+header.site nav a { color: #cdd3de; text-decoration: none; font-size: 12.5px;
+       padding: 4px 9px; border-radius: 6px; background: #23262d; }
+header.site nav a:hover { background: #32363f; }
+header.site nav a.cur { background: #4c8bf5; color: #fff; }
+main { max-width: 900px; margin: 0 auto; padding: 20px 16px 50px; }
+article { background: #fff; border-radius: 10px; padding: 26px 30px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size: 1.45em; margin-top: .2em; } h2 { font-size: 1.15em; margin-top: 1.4em;
+     border-bottom: 1px solid #e4e7ec; padding-bottom: 4px; }
+h3 { font-size: 1em; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+th, td { border: 1px solid #dfe3e8; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #f0f2f5; }
+code { background: #eef0f4; padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+blockquote { border-left: 4px solid #4c8bf5; margin: 10px 0; padding: 6px 14px;
+             background: #f2f6fd; border-radius: 0 6px 6px 0; }
+hr { border: none; border-top: 1px solid #e4e7ec; margin: 22px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+         gap: 14px; margin: 18px 0; }
+.card { background: #fff; border-radius: 10px; padding: 16px 18px;
+        box-shadow: 0 1px 3px rgba(0,0,0,.08); border-top: 3px solid #4c8bf5; }
+.card h3 { margin: 0 0 4px; font-size: 1.02em; }
+.card .meta { color: #6a7280; font-size: 12px; margin-bottom: 8px; }
+.card p { font-size: 13px; margin: 0 0 10px; }
+.card a.btn { display: inline-block; background: #4c8bf5; color: #fff; text-decoration: none;
+        font-size: 12.5px; padding: 5px 12px; border-radius: 6px; }
+.badge { display: inline-block; background: #e8f0e9; color: #2c6e38; font-size: 11.5px;
+         font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+footer.site { text-align: center; color: #7a828e; font-size: 12px; margin-top: 24px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14161a; color: #e6e9ef; }
+  article, .card { background: #1e2126; } th { background: #262a31; }
+  th, td { border-color: #343a43; } code { background: #2a2f37; }
+  blockquote { background: #1c2430; } .badge { background: #1d3323; color: #8fce9b; }
+}
+</style></head><body>
+<header class="site"><div class="wrap">
+<div class="brand">ANEW <span>· independent MCP readiness assessments</span></div>
+<nav><a href="index.html" class="">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="cur">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="">serena</a></nav></div></header>
+<main><article><h1>Exemplar assessment: ffmpeg-skill (kajisho5/ffmpeg-skill)</h1>
+<p><strong>14.5k★ · media-operations MCP server · assessed 2026-12-05 · enforcement re-verified live through 2026-12-06</strong></p>
+<h2>Readiness snapshot — Wave 1</h2>
+<h3>At a glance</h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>ffmpeg-skill</th>
+<th>Fleet reference</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Annotation enforcement</td>
+<td><strong>behavioral, adversarial-proof</strong></td>
+<td>only server in cohort where declared hints hold under argv smuggling</td>
+<td><code>██████████</code> unique</td>
+</tr>
+<tr>
+<td>Annotation coverage</td>
+<td>12/12</td>
+<td>7/8 live servers fully annotated</td>
+<td><code>██████████</code> full</td>
+</tr>
+<tr>
+<td>Error UX</td>
+<td>typed + human dual-channel, exact-command disclosure</td>
+<td>fleet error spectrum spans raw-leak → instructional</td>
+<td>top of spectrum</td>
+</tr>
+<tr>
+<td>Operational discipline</td>
+<td>layered timeouts, cancellation-aware children, stdlib-only transport</td>
+<td>rare combination</td>
+<td>verified</td>
+</tr>
+<tr>
+<td>Baseline scanner (mcpscore)</td>
+<td>86/94 (91%, legacy-era)</td>
+<td>cohort: Scrapling 94% · serena 92%</td>
+<td>solid</td>
+</tr>
+<tr>
+<td>Agent context cost</td>
+<td><strong>19,521 tok (1,627/tool)</strong></td>
+<td>median ≈6.4k · fleet max · gate 8k</td>
+<td><code>░░░░░░░░░░</code> <strong>worst in fleet (2.4× gate) — improvement opportunity</strong></td>
+</tr>
+<tr>
+<td>Discoverable surface</td>
+<td><strong>28.6%</strong> (12 advertised of 42 callable)</td>
+<td>cohort: Scrapling/headroom 100% · serena 5.8% (gated)</td>
+<td><code>██░░░░░░░░</code> widest gap — improvement opportunity</td>
+</tr>
+<tr>
+<td>Protocol freshness</td>
+<td>2024-11-05</td>
+<td>cohort oldest</td>
+<td>upgrade candidate</td>
+</tr>
+</tbody>
+</table>
+<h3>Domain measures (verified)</h3>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enforcement</td>
+<td>readOnlyHint behavior</td>
+<td><code>--plan</code> write argument smuggled via raw argv into a readOnlyHint tool → refused (<code>isError</code>, exit 2, usage dump), <strong>no write occurred</strong> (P3 adversarial test; re-verified live this week)</td>
+</tr>
+<tr>
+<td>Transparency</td>
+<td>Command disclosure</td>
+<td>responses include the exact ffmpeg command line executed</td>
+</tr>
+<tr>
+<td>Error handling</td>
+<td>Typed classification</td>
+<td>dual-channel: human text + structured JSON (<code>error.kind:"input"</code>) — agents act without parsing prose</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>Timeout layering (4× ceiling + 60s), cancellation via <code>on_start</code> handle, <code>on_progress</code> streaming</td>
+<td>stdlib-only transport: zero runtime dependencies</td>
+</tr>
+<tr>
+<td>Agentic behavior</td>
+<td>Independent 5-task eval harness (this week)</td>
+<td>error recovery + capability-gap handling clean; no fabrication across runs</td>
+</tr>
+<tr>
+<td>Surface honesty</td>
+<td>Advertised vs callable</td>
+<td>12 advertised, 42 callable (contract-42 ⊇ listed-41 ⊇ advertised-12) — the gap is measured, not hidden by us</td>
+</tr>
+</tbody>
+</table>
+<h3>Verified strengths</h3>
+<ol>
+<li>The only behavioral enforcement of declared read-only hints in the cohort — holds against argv smuggling</li>
+<li>Exact-command transparency in every response</li>
+<li>Typed, agent-actionable error classification</li>
+<li>Timeout/cancellation discipline + minimal supply chain</li>
+<li>Clean record under independent agentic evaluation (5-task suite, 2026-12-06)</li>
+</ol>
+<h3>Improvement opportunities (measured, non-advisory)</h3>
+<ul>
+<li><strong>Context cost 19,521 tok — the fleet's maximum.</strong> Argparse knob depth dominates (1,627
+  tok/tool vs cohort min 104). Schema compaction or progressive disclosure is the highest-leverage
+  fix in the fleet.</li>
+<li><strong>Discoverable surface 28.6%</strong> — 30 callable tools aren't advertised. We measure the gap
+  rather than assume it: advertising (or formally deprecating) the callable-but-unadvertised
+  layer would close the fleet's most-cited contract violation class on this server.</li>
+<li><strong>Protocol freshness 2024-11-05</strong> — oldest in cohort; upgrading is mechanical.</li>
+</ul>
+<h3>Act on it</h3>
+<ul>
+<li><strong>Maintainers:</strong> enforcement + transparency are the hard parts, and they're done. The three
+  gaps above are all measured and tractable; fixing any earns a re-score with history.</li>
+<li><strong>Readers:</strong> ffmpeg-skill is the reference case for <em>enforcement</em> — and the cautionary
+  counterweight: the best-behaved server in our fleet is also its most context-expensive.
+  Enforcement and economy are different axes; F-014's lesson is that no server tops them all.</li>
+</ul>
+<p><em>Fleet references: 64-target adjudicated sweep (2026-12-05/06). Context costs: 8 servers
+live-measured (rmcp), median ≈6.4k tokens, spread 312–19,521 (63×). All figures dated and
+sourced; raw scanner output adjudicated before publication (13-class false-positive taxonomy —
+adjudication over grep). Full scorecard format: Standard v0.1 (7 domains, 39 metrics) —
+composite tiers arrive with the engine (Wave 2).</em></p>
+<p><em>— Anew · independent MCP readiness assessment · methodology linked at site home</em></p></article>
+<footer class="site">Anew · Wave 1 (positives-first) · 2026-12-06 ·
+<a href="https://github.com/gindinconsulting/anew-readiness" style="color:inherit">source repo</a>
+· we publish downgrades</footer>
+</main></body></html>

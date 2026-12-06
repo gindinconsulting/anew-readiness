@@ -1,0 +1,176 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplar assessment: serena (oraios/serena) — Anew</title><style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       margin: 0; background: #f6f7f9; color: #1a1d21; line-height: 1.55; }
+header.site { background: #14161a; color: #fff; padding: 14px 18px; }
+header.site .wrap { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap;
+       gap: 10px; align-items: baseline; justify-content: space-between; }
+header.site .brand { font-weight: 800; font-size: 17px; letter-spacing: .01em; }
+header.site .brand span { color: #7aa2f7; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
+header.site nav a { color: #cdd3de; text-decoration: none; font-size: 12.5px;
+       padding: 4px 9px; border-radius: 6px; background: #23262d; }
+header.site nav a:hover { background: #32363f; }
+header.site nav a.cur { background: #4c8bf5; color: #fff; }
+main { max-width: 900px; margin: 0 auto; padding: 20px 16px 50px; }
+article { background: #fff; border-radius: 10px; padding: 26px 30px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size: 1.45em; margin-top: .2em; } h2 { font-size: 1.15em; margin-top: 1.4em;
+     border-bottom: 1px solid #e4e7ec; padding-bottom: 4px; }
+h3 { font-size: 1em; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+th, td { border: 1px solid #dfe3e8; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #f0f2f5; }
+code { background: #eef0f4; padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+blockquote { border-left: 4px solid #4c8bf5; margin: 10px 0; padding: 6px 14px;
+             background: #f2f6fd; border-radius: 0 6px 6px 0; }
+hr { border: none; border-top: 1px solid #e4e7ec; margin: 22px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+         gap: 14px; margin: 18px 0; }
+.card { background: #fff; border-radius: 10px; padding: 16px 18px;
+        box-shadow: 0 1px 3px rgba(0,0,0,.08); border-top: 3px solid #4c8bf5; }
+.card h3 { margin: 0 0 4px; font-size: 1.02em; }
+.card .meta { color: #6a7280; font-size: 12px; margin-bottom: 8px; }
+.card p { font-size: 13px; margin: 0 0 10px; }
+.card a.btn { display: inline-block; background: #4c8bf5; color: #fff; text-decoration: none;
+        font-size: 12.5px; padding: 5px 12px; border-radius: 6px; }
+.badge { display: inline-block; background: #e8f0e9; color: #2c6e38; font-size: 11.5px;
+         font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+footer.site { text-align: center; color: #7a828e; font-size: 12px; margin-top: 24px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14161a; color: #e6e9ef; }
+  article, .card { background: #1e2126; } th { background: #262a31; }
+  th, td { border-color: #343a43; } code { background: #2a2f37; }
+  blockquote { background: #1c2430; } .badge { background: #1d3323; color: #8fce9b; }
+}
+</style></head><body>
+<header class="site"><div class="wrap">
+<div class="brand">ANEW <span>· independent MCP readiness assessments</span></div>
+<nav><a href="index.html" class="">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="cur">serena</a></nav></div></header>
+<main><article><h1>Exemplar assessment: serena (oraios/serena)</h1>
+<p><strong>32k★ · coding-agent toolkit MCP server · project metrics re-verified 2026-12-06</strong></p>
+<h2>Readiness snapshot — Wave 1</h2>
+<h3>At a glance</h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>serena</th>
+<th>Fleet reference</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project health</td>
+<td><strong>9 CI workflows · 325 commits/90d · 260+ contributors</strong> (GitHub API, re-verified 2026-12-06)</td>
+<td>healthiest measured metrics in cohort</td>
+<td><code>██████████</code> cohort best</td>
+</tr>
+<tr>
+<td>Baseline scanner (mcpscore)</td>
+<td>131/143 (92%, dual-era)</td>
+<td>cohort: Scrapling 94% · ffmpeg-skill 91%</td>
+<td>second-best</td>
+</tr>
+<tr>
+<td>Annotation coverage</td>
+<td>3/3 (default-state surface)</td>
+<td>7/8 live servers fully annotated</td>
+<td>full (of measured surface)</td>
+</tr>
+<tr>
+<td>Agent context cost</td>
+<td>1,056 tok (default state)</td>
+<td>median ≈6.4k · gate 8k</td>
+<td><code>████░░░░░░</code> passes gate — see gating note</td>
+</tr>
+<tr>
+<td>Surface model</td>
+<td>typed activation gating</td>
+<td>unique in cohort</td>
+<td>design property, explained below</td>
+</tr>
+<tr>
+<td>Error UX</td>
+<td>instructional (qualitative read, dated)</td>
+<td>fleet spectrum: raw-leak → instructional</td>
+<td>top of spectrum</td>
+</tr>
+</tbody>
+</table>
+<h3>Domain measures (verified)</h3>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maintainability</td>
+<td>CI/velocity/contributor base</td>
+<td>9 workflows; 325 commits in 90 days (API-exact); 260+ contributors all-time — the cohort's healthiest engineering metrics</td>
+</tr>
+<tr>
+<td>Surface honesty</td>
+<td>Gating model</td>
+<td>typed marker hierarchy (CanEdit/Optional/SymbolicRead/SymbolicEdit/Beta) + per-context inclusion definitions — the surface is a documented function of context and activation state</td>
+</tr>
+<tr>
+<td>Context economics</td>
+<td>Default-state footprint</td>
+<td>1,056 tok at default — <strong>read this with the gating note below</strong></td>
+</tr>
+<tr>
+<td>Error handling</td>
+<td>Message quality</td>
+<td>instructional errors (qualitative observation, 2026-12-05 — labeled as such)</td>
+</tr>
+</tbody>
+</table>
+<h3>The gating note (why 3 tools and 5.8% need context)</h3>
+<p>Serena's default-state surface is a <strong>bootstrap</strong>: 3 tools until a project is activated, after
+which the typed gating model unlocks context-appropriate capabilities. The fleet's
+"discoverable surface" metric (serena: 5.8% at default state) measures that bootstrap — it is
+a <strong>design property, not a defect</strong>: capabilities are deliberately withheld until activation
+state makes them relevant. We publish the number <em>and</em> its explanation, because a metric
+without context is how good servers get misread. (This is exactly the misread class our
+adjudication layer exists to prevent.)</p>
+<h3>Verified strengths</h3>
+<ol>
+<li>Healthiest project metrics in the cohort (9 CI, 325 commits/90d, 260+ contributors — all re-verified 2026-12-06)</li>
+<li>Second-best baseline scanner score in cohort (131/143)</li>
+<li>A typed, documented surface-gating model — unique in the cohort</li>
+<li>Instructional error messages (qualitative, dated)</li>
+</ol>
+<h3>Improvement opportunities (measured, non-advisory)</h3>
+<ul>
+<li><strong>Default-state discoverability (5.8%)</strong> is by design — but agents that never activate a
+  project see only the bootstrap. A published capability map of the post-activation surface
+  would serve agent developers without changing the design.</li>
+<li><strong>Pagination contract</strong> — fleet-wide pattern; tracked as ecosystem aggregate.</li>
+</ul>
+<h3>Act on it</h3>
+<ul>
+<li><strong>Maintainers:</strong> the engineering-health story is already cohort-best; a published
+  post-activation surface map is the one artifact that would make the gating model legible to
+  agents without touching it. Badge + re-score history offered.</li>
+<li><strong>Readers:</strong> serena is the reference case for <em>project health</em> and for why metrics need
+  their design context.</li>
+</ul>
+<p><em>Fleet references: 64-target adjudicated sweep (2026-12-05/06). Context costs: 8 servers
+live-measured (rmcp), median ≈6.4k tokens, spread 312–19,521 (63×). All figures dated and
+sourced; raw scanner output adjudicated before publication (13-class false-positive taxonomy —
+adjudication over grep). Full scorecard format: Standard v0.1 (7 domains, 39 metrics) —
+composite tiers arrive with the engine (Wave 2).</em></p>
+<p><em>— Anew · independent MCP readiness assessment · methodology linked at site home</em></p></article>
+<footer class="site">Anew · Wave 1 (positives-first) · 2026-12-06 ·
+<a href="https://github.com/gindinconsulting/anew-readiness" style="color:inherit">source repo</a>
+· we publish downgrades</footer>
+</main></body></html>

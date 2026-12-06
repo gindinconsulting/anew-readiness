@@ -1,0 +1,188 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplar assessment: Scrapling (D4Vinci/Scrapling) — Anew</title><style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       margin: 0; background: #f6f7f9; color: #1a1d21; line-height: 1.55; }
+header.site { background: #14161a; color: #fff; padding: 14px 18px; }
+header.site .wrap { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap;
+       gap: 10px; align-items: baseline; justify-content: space-between; }
+header.site .brand { font-weight: 800; font-size: 17px; letter-spacing: .01em; }
+header.site .brand span { color: #7aa2f7; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
+header.site nav a { color: #cdd3de; text-decoration: none; font-size: 12.5px;
+       padding: 4px 9px; border-radius: 6px; background: #23262d; }
+header.site nav a:hover { background: #32363f; }
+header.site nav a.cur { background: #4c8bf5; color: #fff; }
+main { max-width: 900px; margin: 0 auto; padding: 20px 16px 50px; }
+article { background: #fff; border-radius: 10px; padding: 26px 30px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size: 1.45em; margin-top: .2em; } h2 { font-size: 1.15em; margin-top: 1.4em;
+     border-bottom: 1px solid #e4e7ec; padding-bottom: 4px; }
+h3 { font-size: 1em; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+th, td { border: 1px solid #dfe3e8; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #f0f2f5; }
+code { background: #eef0f4; padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+blockquote { border-left: 4px solid #4c8bf5; margin: 10px 0; padding: 6px 14px;
+             background: #f2f6fd; border-radius: 0 6px 6px 0; }
+hr { border: none; border-top: 1px solid #e4e7ec; margin: 22px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+         gap: 14px; margin: 18px 0; }
+.card { background: #fff; border-radius: 10px; padding: 16px 18px;
+        box-shadow: 0 1px 3px rgba(0,0,0,.08); border-top: 3px solid #4c8bf5; }
+.card h3 { margin: 0 0 4px; font-size: 1.02em; }
+.card .meta { color: #6a7280; font-size: 12px; margin-bottom: 8px; }
+.card p { font-size: 13px; margin: 0 0 10px; }
+.card a.btn { display: inline-block; background: #4c8bf5; color: #fff; text-decoration: none;
+        font-size: 12.5px; padding: 5px 12px; border-radius: 6px; }
+.badge { display: inline-block; background: #e8f0e9; color: #2c6e38; font-size: 11.5px;
+         font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+footer.site { text-align: center; color: #7a828e; font-size: 12px; margin-top: 24px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14161a; color: #e6e9ef; }
+  article, .card { background: #1e2126; } th { background: #262a31; }
+  th, td { border-color: #343a43; } code { background: #2a2f37; }
+  blockquote { background: #1c2430; } .badge { background: #1d3323; color: #8fce9b; }
+}
+</style></head><body>
+<header class="site"><div class="wrap">
+<div class="brand">ANEW <span>· independent MCP readiness assessments</span></div>
+<nav><a href="index.html" class="">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="cur">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="">serena</a></nav></div></header>
+<main><article><h1>Exemplar assessment: Scrapling (D4Vinci/Scrapling)</h1>
+<p><strong>108k★ · web-scraping framework with embedded MCP server · assessed 2026-12-05 · artifacts re-verified 2026-12-06</strong></p>
+<h2>Readiness snapshot — Wave 1</h2>
+<h3>At a glance</h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Scrapling</th>
+<th>Fleet reference</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surface consistency</td>
+<td><strong>17 static = 17 wire</strong></td>
+<td>hidden/ghost-tool patterns found across fleet</td>
+<td><code>██████████</code> fully consistent</td>
+</tr>
+<tr>
+<td>Annotation coverage</td>
+<td><strong>17/17</strong> (10 readOnlyHint, 4 destructiveHint)</td>
+<td>7/8 live servers fully annotated · 51/64 repos</td>
+<td><code>██████████</code> <strong>best in cohort</strong></td>
+</tr>
+<tr>
+<td>serverInfo completeness</td>
+<td><strong>5/5</strong></td>
+<td>only server in cohort with all five fields</td>
+<td><code>██████████</code> unique</td>
+</tr>
+<tr>
+<td>Discoverable surface</td>
+<td><strong>100%</strong></td>
+<td>cohort: headroom 100% · ffmpeg-skill 28.6% · serena 5.8% (gated)</td>
+<td>full</td>
+</tr>
+<tr>
+<td>Baseline scanner (mcpscore)</td>
+<td><strong>136/145 (94%)</strong></td>
+<td>best in roster; cohort: serena 92% · ffmpeg-skill 91%</td>
+<td><code>█████████░</code> <strong>roster best</strong></td>
+</tr>
+<tr>
+<td>Agent context cost</td>
+<td>11,504 tok (677/tool)</td>
+<td>median ≈6.4k · gate 8k</td>
+<td><code>██████░░░░</code> over gate (1.4×) — improvement opportunity</td>
+</tr>
+<tr>
+<td>Protocol freshness</td>
+<td>2025-06-18</td>
+<td>cohort newest 2025-11-25</td>
+<td>current-era</td>
+</tr>
+</tbody>
+</table>
+<h3>Domain measures (verified)</h3>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surface honesty</td>
+<td>Static-vs-wire enumeration</td>
+<td>fully consistent; security-forward SDK usage (TokenVerifier, AuthSettings, TransportSecuritySettings)</td>
+</tr>
+<tr>
+<td>Semantics</td>
+<td>Annotation density</td>
+<td>17/17 — the cohort's coverage benchmark</td>
+</tr>
+<tr>
+<td>Integrity</td>
+<td>Identity block</td>
+<td>complete serverInfo (name/title/version/websiteUrl/icons) — the only 5/5 in the cohort</td>
+</tr>
+<tr>
+<td>Error handling</td>
+<td><code>_mcp_tool</code> translation boundary</td>
+<td>framework exceptions wrapped at one boundary; clean-exception census (8 <code>except</code> clauses in 1000+ lines, zero bare)</td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>Happy-path fetch</td>
+<td>4ms (dated observation, 2026-12-05)</td>
+</tr>
+<tr>
+<td>Context economics</td>
+<td>Surface footprint</td>
+<td>11,504 tok — deep browser-automation schemas (~725 tok/tool)</td>
+</tr>
+</tbody>
+</table>
+<h3>Verified strengths</h3>
+<ol>
+<li>Fully consistent surface: 17 static = 17 wire (surface report, re-read 2026-12-06)</li>
+<li>Best annotation coverage in cohort: 17/17</li>
+<li>Only complete serverInfo in the cohort: 5/5 fields</li>
+<li>Best baseline scanner score in roster: 136/145, readiness 33/33 on modern lifecycle checks</li>
+<li>Structural error-translation discipline (code citations, F-019)</li>
+</ol>
+<h3>Improvement opportunities (measured, non-advisory)</h3>
+<ul>
+<li><strong>Context cost 11,504 tok (1.4× the 8k gate)</strong> — schema depth, not tool count; per-tool
+  token trimming or progressive disclosure would clear the gate.</li>
+<li><strong>Pagination contract</strong> — invalid-cursor behavior observed (fleet-wide pattern; tracked as
+  ecosystem aggregate per policy).</li>
+<li>Lower-severity observations are handled through our advisory process (private scorecards and
+  fleet aggregates) — this page celebrates verified strengths; it does not itemize advisory-track
+  findings.</li>
+</ul>
+<h3>Act on it</h3>
+<ul>
+<li><strong>Maintainers:</strong> the two measurable gaps (context cost, pagination) are both tractable and
+  both fleet-relevant — fixing either moves the ecosystem's aggregate, not just your score.
+  Badge + re-score history offered.</li>
+<li><strong>Readers:</strong> Scrapling is the reference case for <em>surface honesty</em> — full documentation of
+  what's callable, fully annotated.</li>
+</ul>
+<p><em>Fleet references: 64-target adjudicated sweep (2026-12-05/06). Context costs: 8 servers
+live-measured (rmcp), median ≈6.4k tokens, spread 312–19,521 (63×). All figures dated and
+sourced; raw scanner output adjudicated before publication (13-class false-positive taxonomy —
+adjudication over grep). Full scorecard format: Standard v0.1 (7 domains, 39 metrics) —
+composite tiers arrive with the engine (Wave 2).</em></p>
+<p><em>— Anew · independent MCP readiness assessment · methodology linked at site home</em></p></article>
+<footer class="site">Anew · Wave 1 (positives-first) · 2026-12-06 ·
+<a href="https://github.com/gindinconsulting/anew-readiness" style="color:inherit">source repo</a>
+· we publish downgrades</footer>
+</main></body></html>

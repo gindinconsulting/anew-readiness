@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anew — independent MCP readiness assessments</title><style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       margin: 0; background: #f6f7f9; color: #1a1d21; line-height: 1.55; }
+header.site { background: #14161a; color: #fff; padding: 14px 18px; }
+header.site .wrap { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap;
+       gap: 10px; align-items: baseline; justify-content: space-between; }
+header.site .brand { font-weight: 800; font-size: 17px; letter-spacing: .01em; }
+header.site .brand span { color: #7aa2f7; }
+header.site nav { display: flex; flex-wrap: wrap; gap: 4px; }
+header.site nav a { color: #cdd3de; text-decoration: none; font-size: 12.5px;
+       padding: 4px 9px; border-radius: 6px; background: #23262d; }
+header.site nav a:hover { background: #32363f; }
+header.site nav a.cur { background: #4c8bf5; color: #fff; }
+main { max-width: 900px; margin: 0 auto; padding: 20px 16px 50px; }
+article { background: #fff; border-radius: 10px; padding: 26px 30px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h1 { font-size: 1.45em; margin-top: .2em; } h2 { font-size: 1.15em; margin-top: 1.4em;
+     border-bottom: 1px solid #e4e7ec; padding-bottom: 4px; }
+h3 { font-size: 1em; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+th, td { border: 1px solid #dfe3e8; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #f0f2f5; }
+code { background: #eef0f4; padding: 1px 5px; border-radius: 4px; font-size: .88em; }
+blockquote { border-left: 4px solid #4c8bf5; margin: 10px 0; padding: 6px 14px;
+             background: #f2f6fd; border-radius: 0 6px 6px 0; }
+hr { border: none; border-top: 1px solid #e4e7ec; margin: 22px 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+         gap: 14px; margin: 18px 0; }
+.card { background: #fff; border-radius: 10px; padding: 16px 18px;
+        box-shadow: 0 1px 3px rgba(0,0,0,.08); border-top: 3px solid #4c8bf5; }
+.card h3 { margin: 0 0 4px; font-size: 1.02em; }
+.card .meta { color: #6a7280; font-size: 12px; margin-bottom: 8px; }
+.card p { font-size: 13px; margin: 0 0 10px; }
+.card a.btn { display: inline-block; background: #4c8bf5; color: #fff; text-decoration: none;
+        font-size: 12.5px; padding: 5px 12px; border-radius: 6px; }
+.badge { display: inline-block; background: #e8f0e9; color: #2c6e38; font-size: 11.5px;
+         font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; }
+footer.site { text-align: center; color: #7a828e; font-size: 12px; margin-top: 24px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14161a; color: #e6e9ef; }
+  article, .card { background: #1e2126; } th { background: #262a31; }
+  th, td { border-color: #343a43; } code { background: #2a2f37; }
+  blockquote { background: #1c2430; } .badge { background: #1d3323; color: #8fce9b; }
+}
+</style></head><body>
+<header class="site"><div class="wrap">
+<div class="brand">ANEW <span>· independent MCP readiness assessments</span></div>
+<nav><a href="index.html" class="cur">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="">serena</a></nav></div></header>
+<main><article><h1>Wave 1 — six exemplars from a 64-server fleet assessment</h1>
+<p>Anew independently assesses the readiness of <strong>MCP servers</strong> — the tools AI agents
+connect to do real work. Every claim we publish cites evidence, carries a date, and
+went through adjudication; <strong>we publish our own errors and downgrades</strong> (see the
+chrome-devtools-mcp page — that's a fairness story we chose to feature).</p>
+<p>Wave 1 is <strong>positives-first</strong>: servers that exemplify agent-readiness practices,
+each maintainer notified before publication per our policy. The harder findings
+from the same 64-server sweep publish through advisory windows in later waves.</p><div class="cards"><div class="card"><h3><a href="exemplar-scrapling.html" style="color:inherit;text-decoration:none">Scrapling</a><span class="badge">exemplar</span></h3><div class="meta">108k★ · web scraping</div><p>Surface consistency: 17 static = 17 wire · 17/17 annotated · only complete serverInfo (5/5)</p><a class="btn" href="exemplar-scrapling.html">Read the scorecard →</a></div>
+<div class="card"><h3><a href="exemplar-headroom.html" style="color:inherit;text-decoration:none">headroom</a><span class="badge">exemplar</span></h3><div class="meta">81.5k★ · context compression</div><p>Leanest context in fleet: 312 tokens · byte-identical round-trips · honest degradation</p><a class="btn" href="exemplar-headroom.html">Read the scorecard →</a></div>
+<div class="card"><h3><a href="exemplar-ffmpeg-skill.html" style="color:inherit;text-decoration:none">ffmpeg-skill</a><span class="badge">exemplar</span></h3><div class="meta">14.5k★ · media operations</div><p>Only behavioral enforcement of read-only hints — holds against argv smuggling</p><a class="btn" href="exemplar-ffmpeg-skill.html">Read the scorecard →</a></div>
+<div class="card"><h3><a href="exemplar-playwright-mcp.html" style="color:inherit;text-decoration:none">playwright-mcp</a><span class="badge">exemplar</span></h3><div class="meta">40.6k★ · browser automation</div><p>25/25 annotated (live re-probe) · honest dangerous-tool naming</p><a class="btn" href="exemplar-playwright-mcp.html">Read the scorecard →</a></div>
+<div class="card"><h3><a href="exemplar-chrome-devtools-mcp.html" style="color:inherit;text-decoration:none">chrome-devtools-mcp</a><span class="badge">exemplar</span></h3><div class="meta">61k★ · browser automation</div><p>33/33 annotated · the published false-positive downgrade — our fairness demo</p><a class="btn" href="exemplar-chrome-devtools-mcp.html">Read the scorecard →</a></div>
+<div class="card"><h3><a href="exemplar-serena.html" style="color:inherit;text-decoration:none">serena</a><span class="badge">exemplar</span></h3><div class="meta">32k★ · coding-agent toolkit</div><p>Healthiest project metrics in cohort · typed surface gating, explained</p><a class="btn" href="exemplar-serena.html">Read the scorecard →</a></div></div><h2>What we measure</h2>
+<p><a href="methodology.html">Honest self-description</a> · surface consistency · behavioral
+enforcement of declared hints · error handling for agents · context economics ·
+operational discipline · project health. Full methodology and evidence standards:
+the <a href="methodology.html">methodology page</a>.</p>
+<h2>The fleet context</h2>
+<p>These six come from a 64-repo adjudicated sweep. Fleet facts readers should hold
+every scorecard against: context costs span <strong>63×</strong> (312 → 19,521 tokens, median
+≈6.4k); 7 of 8 live-measured servers are fully annotated; no server tops every
+axis — including our exemplars (each page lists its own improvement
+opportunities, because a rating that can't show weaknesses can't be trusted).</p>
+<h2>Get your server assessed</h2>
+<p>Early Preview slots are limited. A free assessment produces a shareable
+scorecard — and if anything in it is wrong, we publish the correction.</p>
+<p><em>Contact: reply to any Wave-1 issue on the assessed repositories, or open an issue
+on <a href="https://github.com/gindinconsulting/anew-readiness">this repo</a>.</em></p></article>
+<footer class="site">Anew · Wave 1 (positives-first) · 2026-12-06 ·
+<a href="https://github.com/gindinconsulting/anew-readiness" style="color:inherit">source repo</a>
+· we publish downgrades</footer>
+</main></body></html>
