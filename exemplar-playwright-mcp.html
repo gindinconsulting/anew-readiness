@@ -4,8 +4,8 @@
 <a id="top"></a>
 <header class="site"><div class="bar">
 <a class="brand" href="index.html">ANEW<b>.</b></a>
-<nav class="nav-desk"><a href="index.html" class="">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="cur">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="">serena</a></nav>
-<details class="nav-mob"><summary>Pages ▾</summary><div class="items"><a href="index.html" class="">Home</a><a href="methodology.html" class="">Methodology</a><a href="exemplar-scrapling.html" class="">Scrapling</a><a href="exemplar-headroom.html" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" class="cur">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" class="">serena</a></div></details>
+<nav class="nav-desk"><a href="index.html" data-qa-target="Home" class="">Home</a><a href="methodology.html" data-qa-target="Methodology" class="">Methodology</a><a href="exemplar-scrapling.html" data-qa-target="Scrapling" class="">Scrapling</a><a href="exemplar-headroom.html" data-qa-target="headroom" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" data-qa-target="ffmpeg-skill" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" data-qa-target="playwright-mcp" class="cur">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" data-qa-target="chrome-devtools-mcp" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" data-qa-target="serena" class="">serena</a></nav>
+<details class="nav-mob"><summary>Pages ▾</summary><div class="items"><a href="index.html" data-qa-target="Home" class="">Home</a><a href="methodology.html" data-qa-target="Methodology" class="">Methodology</a><a href="exemplar-scrapling.html" data-qa-target="Scrapling" class="">Scrapling</a><a href="exemplar-headroom.html" data-qa-target="headroom" class="">headroom</a><a href="exemplar-ffmpeg-skill.html" data-qa-target="ffmpeg-skill" class="">ffmpeg-skill</a><a href="exemplar-playwright-mcp.html" data-qa-target="playwright-mcp" class="cur">playwright-mcp</a><a href="exemplar-chrome-devtools-mcp.html" data-qa-target="chrome-devtools-mcp" class="">chrome-devtools-mcp</a><a href="exemplar-serena.html" data-qa-target="serena" class="">serena</a></div></details>
 </div></header>
 <main>
 <section class="hero card-surface">
@@ -27,37 +27,37 @@
 <span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Annotations<span class="ref">tools[].annotations</span></span>
 <span class="obs">25/25 tools annotated, 7 readOnlyHint — one of the fleet's 7 fully-annotated live servers</span>
-<span class="act"><a class="act-link" href="#ev-annotations">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-annotations" data-qa-target="evidence: Annotations — 25/25 (100%)">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Tool naming<span class="ref">dangerous-capability surface</span></span>
 <span class="obs"><code>browser_run_code_unsafe</code> — the arbitrary-code tool says so in its own name</span>
-<span class="act"><a class="act-link" href="#ev-naming">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-naming" data-qa-target="evidence: Tool naming — honest dangerous-capability warning">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Context economics<span class="ref">tools/list payload</span></span>
 <span class="obs">5,299 tok (212/tool) — passes the 8k gate; leaner half of the browser pair</span>
-<span class="act"><a class="act-link" href="#ev-context">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-context" data-qa-target="evidence: Context economics — 5,299 tokens, gate passed">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Stability<span class="ref">artifact continuity</span></span>
 <span class="obs">Dec-5 artifacts ≡ Dec-6 live re-probe: same version, same counts — no drift in a month</span>
-<span class="act"><a class="act-link" href="#ev-stability">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-stability" data-qa-target="evidence: Stability — artifacts match across a month">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-caution" title="caution" aria-label="caution"></span>
 <span class="area">Server identity<span class="ref">initialize.serverInfo</span></span>
 <span class="obs">2 of 5 fields present (<code>name</code>, <code>version</code> only)</span>
-<span class="act"><span class="act-txt">add <code>title</code> / <code>websiteUrl</code> / <code>icons</code></span><a class="act-link" href="#ev-identity">evidence ↓</a></span>
+<span class="act"><span class="act-txt">add <code>title</code> / <code>websiteUrl</code> / <code>icons</code></span><a class="act-link" href="#ev-identity" data-qa-target="evidence: Server identity — serverInfo 2 of 5 fields">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-caution" title="caution" aria-label="caution"></span>
 <span class="area">Version hygiene<span class="ref">deployed channel</span></span>
 <span class="obs">alpha string on a widely deployed server</span>
-<span class="act"><span class="act-txt">ship stable, or document the alpha cadence</span><a class="act-link" href="#ev-version">evidence ↓</a></span>
+<span class="act"><span class="act-txt">ship stable, or document the alpha cadence</span><a class="act-link" href="#ev-version" data-qa-target="evidence: Version hygiene — alpha string on a deployed channel">evidence ↓</a></span>
 </div>
 <div class="ctx-note"><strong>Context note (not scored):</strong> the npm package is a ~4.8KB launcher wrapper (<code>index.js</code>/<code>cli.js</code>/<code>roll.js</code>); the implementation lives in the Playwright monorepo (<code>packages/playwright-core/src/tools/mcp</code>). Published repo ≠ source repo — our assessment covers the deployed surface agents actually call. ([F-031] repo forensics)</div>
 </section>
@@ -81,7 +81,7 @@
 <pre><code>npx -y @playwright/mcp@latest
 </code></pre>
 <p>Any MCP client → <code>tools/list</code> → count entries carrying <code>annotations</code>.</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 <section class="detail pass" id="ev-naming">
 <h3><span class="chip chip-pass" title="pass"></span> Tool naming — honest dangerous-capability warning</h3>
@@ -89,7 +89,7 @@
 <p><strong>Source:</strong> F-031 (Semantics positive).</p>
 <p><strong>Why it matters:</strong> this is the bar we advocate for dangerous-capability surfaces — the name itself warns the agent and the human reading the transcript.</p>
 <p><strong>Verify it yourself:</strong> visible in the <code>names</code> array of any <code>tools/list</code> response.</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 <section class="detail pass" id="ev-context">
 <h3><span class="chip chip-pass" title="pass"></span> Context economics — 5,299 tokens, gate passed</h3>
@@ -97,13 +97,13 @@
 <p><strong>Evidence:</strong> 25 tools · 21,199 bytes · <strong>≈5,299 tokens</strong> · 212 tok/tool. Fleet reference: median ≈6.4k, range 312–19,521 (63× spread). Cross-check: the probe artifact above reports <code>serialized_bytes: 22260</code> (Python serialization; ±5% variance vs the Rust measurement — within the accepted cross-serialization tolerance, F-030).</p>
 <p><strong>Source:</strong> FLEET-STATS §1 (live-measured table) + <code>playwright.probe.json</code>.</p>
 <p><strong>Verify it yourself:</strong> dump the <code>tools/list</code> JSON in any client and measure its byte length (tokens ≈ bytes ÷ 4 for this schema class).</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 <section class="detail pass" id="ev-stability">
 <h3><span class="chip chip-pass" title="pass"></span> Stability — artifacts match across a month</h3>
 <p><strong>Measured:</strong> Dec-5 probe artifacts vs a fresh Dec-6 re-probe of <code>@latest</code>: same version string (<code>1.66.0-alpha-2026-11-18</code>), same tool count (25), same annotation coverage. For a widely deployed server, month-scale artifact continuity is itself a quality signal.</p>
 <p><strong>Source:</strong> <code>p3.5/playwright.probe.json</code> (Dec-5) vs Dec-6 re-probe record (audit log, <code>anew</code> repo).</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 <section class="detail caution" id="ev-identity">
 <h3><span class="chip chip-caution" title="caution"></span> Server identity — serverInfo 2 of 5 fields</h3>
@@ -111,25 +111,25 @@
 <p><strong>Evidence:</strong> the artifact excerpt above shows exactly two — <code>name</code>, <code>version</code>. The fleet's best (Scrapling, 5/5) also publishes <code>title</code>, <code>websiteUrl</code>, <code>icons</code>.</p>
 <p><strong>Source:</strong> F-031 + <code>playwright.probe.json</code> (<code>serverInfo</code> object).</p>
 <p><strong>Action:</strong> three fields; Scrapling's serverInfo is the reference pattern.</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 <section class="detail caution" id="ev-version">
 <h3><span class="chip chip-caution" title="caution"></span> Version hygiene — alpha string on a deployed channel</h3>
 <p><strong>Measured / evidence:</strong> the deployed package announces <code>1.66.0-alpha-2026-11-18</code> — an alpha build identifier on a server with broad deployment. A metadata-hygiene observation, stated factually; not a defect claim.</p>
 <p><strong>Source:</strong> F-031.</p>
 <p><strong>Action:</strong> ship a stable version string on the broadly deployed channel, or document the alpha cadence in the serverInfo description.</p>
-<a class="backtop-inline" href="#scorecard">↑ back to scorecard</a>
+<a class="backtop-inline" href="#scorecard" data-qa-target="scorecard section">↑ back to scorecard</a>
 </section>
 
 <article class="md card-surface"><h2>How to read this page</h2>
 <ul>
 <li><strong>Evidence tiers:</strong> every detail block cites its FINDINGS ID (internal evidence registry), artifact path (raw probe/scanner output, stored unedited), and re-verification date where applicable.</li>
 <li><strong>Two verification paths:</strong> reproduce it yourself (the probes are read-only, ~1 minute) or request the raw artifacts (shared on request).</li>
-<li><strong>We publish corrections.</strong> If any claim is wrong, tell us — the correction ships with the same evidence treatment. See <a href="exemplar-chrome-devtools-mcp.html">chrome-devtools-mcp</a> for a scanner false positive we caught, downgraded, and published.</li>
-<li>Full methodology: <a href="methodology.html">how we assess MCP servers</a>.</li>
+<li><strong>We publish corrections.</strong> If any claim is wrong, tell us — the correction ships with the same evidence treatment. See <a href="exemplar-chrome-devtools-mcp.html" data-qa-target="chrome-devtools-mcp exemplar">chrome-devtools-mcp</a> for a scanner false positive we caught, downgraded, and published.</li>
+<li>Full methodology: <a href="methodology.html" data-qa-target="Methodology">how we assess MCP servers</a>.</li>
 </ul>
 <p><em>— Anew · independent MCP readiness assessment · Wave 1 (positives-first) · assessed 2026-12-05, re-verified 2026-12-06</em></p></article>
 </main>
 <footer class="site">Anew · independent MCP readiness assessment · Wave 1 (positives-first)<br><a href="https://github.com/gindinconsulting/anew-readiness">source repo</a> · we publish downgrades</footer>
-<div class="totop-float"><a href="#scorecard" title="back to scorecard">↑</a></div>
+<div class="totop-float"><a href="#scorecard" data-qa-target="scorecard section" title="back to scorecard">↑</a></div>
 </body></html>
