@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>playwright-mcp — exemplar assessment</title><link rel="stylesheet" href="styles.css?v=6b167160d2"></head><body>
+<title>playwright-mcp — exemplar assessment</title><link rel="stylesheet" href="styles.css?v=1017da0ce3"></head><body>
 <a id="top"></a>
 <header class="site"><div class="bar">
 <a class="brand" href="index.html">ANEW<b>.</b></a>
@@ -10,7 +10,7 @@
 <main>
 <section class="hero card-surface">
 <h1>playwright-mcp <span class="subtitle">(microsoft/playwright-mcp)</span></h1>
-<div class="meta"><b>40.6k★</b> · browser-automation MCP server · assessed 2026-12-05/06 · tested version <b>1.66.0-alpha-2026-11-18</b></div>
+<div class="meta"><b>40.6k★</b> · browser-automation MCP server · assessed 2026-12-05/06 · tested version <b class="nw">1.66.0-alpha-2026-11-18</b></div>
 <div class="verdict"><strong>Verdict in 30 seconds:</strong> one of the most completely annotated servers in our fleet (25/25 tools), passes the context-cost gate, and names its single most dangerous tool honestly. Two caution items (incomplete identity block, alpha version string on a widely deployed server) — both small, both actionable. <strong>Every row links to its evidence, with reproduce-it-yourself instructions.</strong></div>
 </section>
 
@@ -19,44 +19,45 @@
 <div class="sub">One row per observation — each links to its evidence below.</div>
 <div class="legend">
 <span><span class="chip chip-pass"></span> pass</span>
-<span><span class="chip chip-caution"></span> caution (improvement opportunity)</span>
-<span><span class="chip chip-critical"></span> critical (publishes via advisory window — none on Wave-1 pages)</span>
+<span><span class="chip chip-caution"></span> caution</span>
+<span><span class="chip chip-critical"></span> critical</span>
 </div>
+<div class="legend-note">caution = improvement opportunity, non-critical · critical-track findings publish through advisory windows per policy — none appear on Wave-1 pages.</div>
 <div class="sc-row">
-<span class="chip chip-chip-pass" title="pass" aria-label="pass"></span>
+<span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Annotations<span class="ref">tools[].annotations</span></span>
 <span class="obs">25/25 tools annotated, 7 readOnlyHint — one of the fleet's 7 fully-annotated live servers</span>
-<span class="act"> <a href="#ev-annotations">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-annotations">evidence ↓</a></span>
 </div>
 <div class="sc-row">
-<span class="chip chip-chip-pass" title="pass" aria-label="pass"></span>
+<span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Tool naming<span class="ref">dangerous-capability surface</span></span>
 <span class="obs"><code>browser_run_code_unsafe</code> — the arbitrary-code tool says so in its own name</span>
-<span class="act"> <a href="#ev-naming">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-naming">evidence ↓</a></span>
 </div>
 <div class="sc-row">
-<span class="chip chip-chip-pass" title="pass" aria-label="pass"></span>
+<span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Context economics<span class="ref">tools/list payload</span></span>
 <span class="obs">5,299 tok (212/tool) — passes the 8k gate; leaner half of the browser pair</span>
-<span class="act"> <a href="#ev-context">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-context">evidence ↓</a></span>
 </div>
 <div class="sc-row">
-<span class="chip chip-chip-pass" title="pass" aria-label="pass"></span>
+<span class="chip chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Stability<span class="ref">artifact continuity</span></span>
 <span class="obs">Dec-5 artifacts ≡ Dec-6 live re-probe: same version, same counts — no drift in a month</span>
-<span class="act"> <a href="#ev-stability">evidence ↓</a></span>
+<span class="act"><a class="act-link" href="#ev-stability">evidence ↓</a></span>
 </div>
 <div class="sc-row">
-<span class="chip chip-chip-caution" title="caution" aria-label="caution"></span>
+<span class="chip chip-caution" title="caution" aria-label="caution"></span>
 <span class="area">Server identity<span class="ref">initialize.serverInfo</span></span>
 <span class="obs">2 of 5 fields present (<code>name</code>, <code>version</code> only)</span>
-<span class="act">add <code>title</code> / <code>websiteUrl</code> / <code>icons</code> <a href="#ev-identity">evidence ↓</a></span>
+<span class="act"><span class="act-txt">add <code>title</code> / <code>websiteUrl</code> / <code>icons</code></span><a class="act-link" href="#ev-identity">evidence ↓</a></span>
 </div>
 <div class="sc-row">
-<span class="chip chip-chip-caution" title="caution" aria-label="caution"></span>
+<span class="chip chip-caution" title="caution" aria-label="caution"></span>
 <span class="area">Version hygiene<span class="ref">deployed channel</span></span>
 <span class="obs">alpha string on a widely deployed server</span>
-<span class="act">ship stable, or document the alpha cadence <a href="#ev-version">evidence ↓</a></span>
+<span class="act"><span class="act-txt">ship stable, or document the alpha cadence</span><a class="act-link" href="#ev-version">evidence ↓</a></span>
 </div>
 <div class="ctx-note"><strong>Context note (not scored):</strong> the npm package is a ~4.8KB launcher wrapper (<code>index.js</code>/<code>cli.js</code>/<code>roll.js</code>); the implementation lives in the Playwright monorepo (<code>packages/playwright-core/src/tools/mcp</code>). Published repo ≠ source repo — our assessment covers the deployed surface agents actually call. ([F-031] repo forensics)</div>
 </section>
