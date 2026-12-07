@@ -112,7 +112,7 @@ main { max-width: 1000px; margin: 0 auto; padding: 20px 18px 70px; }
 
 /* ---------- detail cards ---------- */
 section.detail { padding: 22px 26px; margin-bottom: 14px;
-  border-left: 4px solid var(--info); scroll-margin-top: 96px; }
+  border-left: 4px solid var(--info); }
 section.detail.pass { border-left-color: var(--green); }
 section.detail.caution { border-left-color: var(--amber); }
 section.detail.critical { border-left-color: var(--red); }
