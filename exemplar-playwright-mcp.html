@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>playwright-mcp — exemplar assessment</title><link rel="stylesheet" href="styles.css"></head><body>
+<title>playwright-mcp — exemplar assessment</title><link rel="stylesheet" href="styles.css?v=6b167160d2"></head><body>
 <a id="top"></a>
 <header class="site"><div class="bar">
 <a class="brand" href="index.html">ANEW<b>.</b></a>
@@ -9,9 +9,9 @@
 </div></header>
 <main>
 <section class="hero card-surface">
-<h1>playwright-mcp</h1>
+<h1>playwright-mcp <span class="subtitle">(microsoft/playwright-mcp)</span></h1>
 <div class="meta"><b>40.6k★</b> · browser-automation MCP server · assessed 2026-12-05/06 · tested version <b>1.66.0-alpha-2026-11-18</b></div>
-<div class="verdict">**Verdict in 30 seconds:** one of the most completely annotated servers in our fleet (25/25 tools), passes the context-cost gate, and names its single most dangerous tool honestly. Two caution items (incomplete identity block, alpha version string on a widely deployed server) — both small, both actionable. **Every row links to its evidence, with reproduce-it-yourself instructions.**</div>
+<div class="verdict"><strong>Verdict in 30 seconds:</strong> one of the most completely annotated servers in our fleet (25/25 tools), passes the context-cost gate, and names its single most dangerous tool honestly. Two caution items (incomplete identity block, alpha version string on a widely deployed server) — both small, both actionable. <strong>Every row links to its evidence, with reproduce-it-yourself instructions.</strong></div>
 </section>
 
 <section class="sc card-surface">
@@ -31,7 +31,7 @@
 <div class="sc-row">
 <span class="chip chip-chip-pass" title="pass" aria-label="pass"></span>
 <span class="area">Tool naming<span class="ref">dangerous-capability surface</span></span>
-<span class="obs">`browser_run_code_unsafe` — the arbitrary-code tool says so in its own name</span>
+<span class="obs"><code>browser_run_code_unsafe</code> — the arbitrary-code tool says so in its own name</span>
 <span class="act"> <a href="#ev-naming">evidence ↓</a></span>
 </div>
 <div class="sc-row">
@@ -49,8 +49,8 @@
 <div class="sc-row">
 <span class="chip chip-chip-caution" title="caution" aria-label="caution"></span>
 <span class="area">Server identity<span class="ref">initialize.serverInfo</span></span>
-<span class="obs">2 of 5 fields present (`name`, `version` only)</span>
-<span class="act">add `title` / `websiteUrl` / `icons` <a href="#ev-identity">evidence ↓</a></span>
+<span class="obs">2 of 5 fields present (<code>name</code>, <code>version</code> only)</span>
+<span class="act">add <code>title</code> / <code>websiteUrl</code> / <code>icons</code> <a href="#ev-identity">evidence ↓</a></span>
 </div>
 <div class="sc-row">
 <span class="chip chip-chip-caution" title="caution" aria-label="caution"></span>
@@ -58,11 +58,11 @@
 <span class="obs">alpha string on a widely deployed server</span>
 <span class="act">ship stable, or document the alpha cadence <a href="#ev-version">evidence ↓</a></span>
 </div>
-<div class="ctx-note">**Context note (not scored):** the npm package is a ~4.8KB launcher wrapper (`index.js`/`cli.js`/`roll.js`); the implementation lives in the Playwright monorepo (`packages/playwright-core/src/tools/mcp`). Published repo ≠ source repo — our assessment covers the deployed surface agents actually call. ([F-031] repo forensics)</div>
+<div class="ctx-note"><strong>Context note (not scored):</strong> the npm package is a ~4.8KB launcher wrapper (<code>index.js</code>/<code>cli.js</code>/<code>roll.js</code>); the implementation lives in the Playwright monorepo (<code>packages/playwright-core/src/tools/mcp</code>). Published repo ≠ source repo — our assessment covers the deployed surface agents actually call. ([F-031] repo forensics)</div>
 </section>
 
 <h2 class="detail-heading">Detail — evidence for every row</h2>
-<section class="detail chip-pass" id="ev-annotations">
+<section class="detail pass" id="ev-annotations">
 <h3><span class="chip chip-pass" title="pass"></span> Annotations — 25/25 (100%)</h3>
 <p><strong>Measured:</strong> live <code>tools/list</code> handshake against the published npm package — no tool invocations, no writes, no data collected.</p>
 <p><strong>Evidence</strong> (<code>pilot/reports/p3.5/playwright.probe.json</code>, verbatim excerpt):</p>
@@ -78,14 +78,14 @@
 <p><strong>Verify it yourself:</strong> run <code>npx -y @playwright/mcp@latest</code> in any MCP client, call <code>tools/list</code>, count entries carrying <code>annotations</code>.</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
-<section class="detail chip-pass" id="ev-naming">
+<section class="detail pass" id="ev-naming">
 <h3><span class="chip chip-pass" title="pass"></span> Tool naming — honest dangerous-capability warning</h3>
 <p><strong>Measured:</strong> the tool inventory (artifact above, <code>names</code> array) contains <strong><code>browser_run_code_unsafe</code></strong> — the one tool that executes arbitrary code carries a warning in its own name, before invocation.</p>
 <p><strong>Source:</strong> F-031 (Semantics positive). <strong>Why it matters:</strong> this is the bar we advocate for dangerous-capability surfaces — the name itself warns the agent and the human reading the transcript.</p>
 <p><strong>Verify it yourself:</strong> visible in the <code>names</code> array of any <code>tools/list</code> response.</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
-<section class="detail chip-pass" id="ev-context">
+<section class="detail pass" id="ev-context">
 <h3><span class="chip chip-pass" title="pass"></span> Context economics — 5,299 tokens, gate passed</h3>
 <p><strong>Measured:</strong> serialized <code>tools/list</code> payload size across the fleet's 8 live-measured servers (rmcp-based measurement engine).</p>
 <p><strong>Evidence:</strong> 25 tools · 21,199 bytes · <strong>≈5,299 tokens</strong> · 212 tok/tool. Fleet reference: median ≈6.4k, range 312–19,521 (63× spread). Cross-check: the probe artifact above reports <code>serialized_bytes: 22260</code> (Python serialization; ±5% variance vs the Rust measurement — within the accepted cross-serialization tolerance, F-030).</p>
@@ -93,13 +93,13 @@
 <p><strong>Verify it yourself:</strong> dump the <code>tools/list</code> JSON in any client and measure its byte length (tokens ≈ bytes ÷ 4 for this schema class).</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
-<section class="detail chip-pass" id="ev-stability">
+<section class="detail pass" id="ev-stability">
 <h3><span class="chip chip-pass" title="pass"></span> Stability — artifacts match across a month</h3>
 <p><strong>Measured:</strong> Dec-5 probe artifacts vs a fresh Dec-6 re-probe of <code>@latest</code>: same version string (<code>1.66.0-alpha-2026-11-18</code>), same tool count (25), same annotation coverage. For a widely deployed server, month-scale artifact continuity is itself a quality signal.</p>
 <p><strong>Source:</strong> <code>p3.5/playwright.probe.json</code> (Dec-5) vs Dec-6 re-probe record (audit log, <code>anew</code> repo).</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
-<section class="detail chip-caution" id="ev-identity">
+<section class="detail caution" id="ev-identity">
 <h3><span class="chip chip-caution" title="caution"></span> Server identity — serverInfo 2 of 5 fields</h3>
 <p><strong>Measured:</strong> fields present in the <code>initialize</code> response's <code>serverInfo</code> object.</p>
 <p><strong>Evidence:</strong> the artifact excerpt above shows exactly two — <code>name</code>, <code>version</code>. The fleet's best (Scrapling, 5/5) also publishes <code>title</code>, <code>websiteUrl</code>, <code>icons</code>.</p>
@@ -107,7 +107,7 @@
 <p><strong>Action:</strong> three fields; Scrapling's serverInfo is the reference pattern.</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
-<section class="detail chip-caution" id="ev-version">
+<section class="detail caution" id="ev-version">
 <h3><span class="chip chip-caution" title="caution"></span> Version hygiene — alpha string on a deployed channel</h3>
 <p><strong>Measured / evidence:</strong> the deployed package announces <code>1.66.0-alpha-2026-11-18</code> — an alpha build identifier on a server with broad deployment. A metadata-hygiene observation, stated factually; not a defect claim.</p>
 <p><strong>Source:</strong> F-031.</p>
