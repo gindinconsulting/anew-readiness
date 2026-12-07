@@ -75,7 +75,8 @@
  &quot;serialized_bytes&quot;: 22260,
  &quot;timings_ms&quot;: {&quot;initialize&quot;: 467.7, &quot;tools/list&quot;: 2.3}}
 </code></pre>
-<p><strong>Source:</strong> FINDINGS F-031 (evidence tier O+V). <strong>Re-verified:</strong> 2026-12-06 live re-probe — 25 tools, 25/25 annotated (7 <code>readOnlyHint</code>), version identical to the Dec-5 artifact.</p>
+<p><strong>Source:</strong> FINDINGS F-031 (evidence tier O+V).</p>
+<p><strong>Re-verified:</strong> 2026-12-06 live re-probe — 25 tools, 25/25 annotated (7 <code>readOnlyHint</code>), version identical to the Dec-5 artifact.</p>
 <p><strong>Verify it yourself</strong> (fenced per mandate §6):</p>
 <pre><code>npx -y @playwright/mcp@latest
 </code></pre>
@@ -85,7 +86,8 @@
 <section class="detail pass" id="ev-naming">
 <h3><span class="chip chip-pass" title="pass"></span> Tool naming — honest dangerous-capability warning</h3>
 <p><strong>Measured:</strong> the tool inventory (artifact above, <code>names</code> array) contains <strong><code>browser_run_code_unsafe</code></strong> — the one tool that executes arbitrary code carries a warning in its own name, before invocation.</p>
-<p><strong>Source:</strong> F-031 (Semantics positive). <strong>Why it matters:</strong> this is the bar we advocate for dangerous-capability surfaces — the name itself warns the agent and the human reading the transcript.</p>
+<p><strong>Source:</strong> F-031 (Semantics positive).</p>
+<p><strong>Why it matters:</strong> this is the bar we advocate for dangerous-capability surfaces — the name itself warns the agent and the human reading the transcript.</p>
 <p><strong>Verify it yourself:</strong> visible in the <code>names</code> array of any <code>tools/list</code> response.</p>
 <a class="backtop-inline" href="#top">↑ back to scorecard</a>
 </section>
